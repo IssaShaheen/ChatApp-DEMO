@@ -1,0 +1,47 @@
+[
+    {
+        "sender": "loai",
+        "text": "hello",
+        "time": "20:00"
+    },
+    {
+        "sender": "lo a  i",
+        "text": "      hel  lo",
+        "time": "2 0 :00"
+    },
+    {
+        "sender": "lo a       i",
+        "text": "hel  lo",
+        "time": "2 0 :00"
+    },
+    {
+        "sender": "lo a       i",
+        "text": "hel  lo",
+        "time": "2 0 :00"
+    },
+    {
+        "sender": "lo a       i",
+        "text": "hel  lo",
+        "time": "2 0 :00"
+    },
+    {
+        "sender": "ALi",
+        "text": "How are you ?",
+        "time": "21 :00"
+    },
+    {
+        "sender": "lkjmnn",
+        "text": "Kefak",
+        "time": "02:17"
+    },
+    {
+        "sender": "serjt",
+        "text": "rjtjtrjhhhhhhh",
+        "time": "02:19"
+    },
+    {
+        "sender": "serjt",
+        "text": "ffjh",
+        "time": "02:19"
+    }
+]

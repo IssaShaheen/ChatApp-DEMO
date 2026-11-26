@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChatApp - Chat</title>
+    <link rel="stylesheet" href="chat.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+<body>
+    <main class="chat-app">
+        <aside class="sidebar">
+            <div class="sidebar-header"><h1>ChatApp</h1><i class="bx bx-message-rounded-dots"></i></div>
+            <div class="search-box"><i class="bx bx-search"></i><input id="contactSearch" type="search" placeholder="Search senders"></div>
+            <h2 class="section-title">Message senders</h2>
+            <div class="contact-list" id="contactList">
+                <button class="contact active" type="button" data-contact="*" data-status="All messages" data-avatar="#">
+                    <span class="avatar">#</span>
+                    <span class="contact-text"><strong>All messages</strong><small>Shared message list</small></span>
+                </button>
+            </div>
+            <div class="sidebar-footer">
+                <div class="my-avatar" id="myAvatar">?</div>
+                <div class="account-info"><strong id="accountName">Your account</strong><small><i class="status-dot online"></i>Logged in</small></div>
+                <a class="logout" id="logoutLink" href="index.html" title="Log out" aria-label="Log out"><i class="bx bx-log-out"></i></a>
+            </div>
+        </aside>
+        <section class="conversation">
+            <header class="conversation-header">
+                <div class="avatar" id="chatAvatar">#</div>
+                <div class="person-details"><h2 id="chatName">All messages</h2><p id="chatStatus">Messages stored on server</p></div>
+                <span class="header-note">Chat</span>
+            </header>
+            <section class="messages" id="messages" aria-live="polite"><p class="date-label">Messages</p></section>
+            <form class="message-form" id="messageForm">
+                <input id="messageInput" type="text" placeholder="Write a message..." autocomplete="off" required>
+                <button type="submit"><i class="bx bx-send"></i><span>Send</span></button>
+            </form>
+            <p id="chatError" role="alert" style="padding:0 20px;color:#c62828"></p>
+        </section>
+    </main>
+    <script src="chat.js"></script>
+</body>
+</html>

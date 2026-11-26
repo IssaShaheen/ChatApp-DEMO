@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login / Registration Form</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="auth-wrapper" id="authWrapper">
+        <div class="form-panel login-panel">
+            <form id="loginForm" action="#" novalidate>
+                <h1>Login</h1>
+                <div class="input-group">
+                    <input type="text" name="username" placeholder="Username" autocomplete="username" required />
+                    <i class="bx bxs-user"></i>
+                </div>
+                <div class="input-group">
+                    <input type="password" name="password" placeholder="Password" autocomplete="current-password" required />
+                    <i class="bx bxs-lock-alt"></i>
+                </div>
+                <button type="submit" class="btn-primary">Login</button>
+                <p id="loginMessage" class="form-message" role="alert"></p>
+            </form>
+        </div>
+        <div class="form-panel register-panel">
+            <form id="registerForm" action="#" novalidate>
+                <h1>Registration</h1>
+                <div class="input-group">
+                    <input type="text" name="username" placeholder="Username" autocomplete="username" required />
+                    <i class="bx bxs-user"></i>
+                </div>
+                <div class="input-group">
+                    <input type="email" name="email" placeholder="Email" autocomplete="email" required />
+                    <i class="bx bxs-envelope"></i>
+                </div>
+                <div class="input-group">
+                    <input type="password" name="password" placeholder="Password (at least 6 characters)" autocomplete="new-password" minlength="6" required />
+                    <i class="bx bxs-lock-alt"></i>
+                </div>
+                <button type="submit" class="btn-primary">Register</button>
+                <p id="registerMessage" class="form-message" role="alert"></p>
+            </form>
+        </div>
+        <div class="overlay-container">
+            <div class="overlay-panel overlay-left">
+                <h2>Hello, Welcome!</h2><p>Don't have an account?</p>
+                <button type="button" class="btn-outline" id="goRegister">Register</button>
+            </div>
+            <div class="overlay-panel overlay-right">
+                <h2>Welcome Back!</h2><p>Already have an account?</p>
+                <button type="button" class="btn-outline" id="goLogin">Login</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
